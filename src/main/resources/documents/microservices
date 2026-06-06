@@ -1,0 +1,2 @@
+Microservices architecture divides applications into independently deployable services.
+Each service owns its own data and communicates using APIs.

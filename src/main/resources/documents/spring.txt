@@ -1,0 +1,2 @@
+Spring boot is java framework used for building production-ready applications.
+Spring boot provides auto-configuration, embedded servers, dependency injection and actuator endpoints.

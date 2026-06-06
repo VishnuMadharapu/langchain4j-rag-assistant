@@ -1,0 +1,2 @@
+Java is an object-oriented-programming.
+It supports multithreading, garbage collection and platform independence.
